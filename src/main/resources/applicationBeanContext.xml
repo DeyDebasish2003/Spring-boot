@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+    <bean id="test" class="com.example.Car">
+
+        <!-- the id can be anything but this should be used while making the object
+
+        for example :
+
+         Car x = (Car) context.getBean("test");
+
+
+         the test should be followed and used after using the getbean method
+
+
+
+
+        -->
+
+        <property name="name" value="hey this is the value of the bean "/>
+    </bean>
+</beans>
